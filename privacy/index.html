@@ -35,8 +35,8 @@
 <main class="wrap">
   <article class="doc">
     <h1 data-i18n="pp.title">Privacy policy</h1>
-    <p class="meta" data-i18n="pp.updated">Last updated: 30 October 2026</p>
-    <p data-i18n-html="pp.intro">This policy explains how the Capsify Android app ("the app") and this website handle your information. Capsify is published by Capsify ("we", "us"). For privacy questions, contact <a href="mailto:capsifyapp@gmail.com">capsifyapp@gmail.com</a>.</p>
+    <p class="meta" data-i18n="pp.updated">Last updated: 19 December 2026</p>
+    <p data-i18n-html="pp.intro">This policy explains how the Capsify app for Android and iOS ("the app") and this website handle your information. Capsify is published by Capsify ("we", "us"). For privacy questions, contact <a href="mailto:capsifyapp@gmail.com">capsifyapp@gmail.com</a>.</p>
 
     <nav class="toc" aria-label="Contents">
       <ol>
@@ -44,12 +44,12 @@
         <li><a href="#device" data-i18n="pp.device.h">Information on your device</a></li>
         <li><a href="#photos" data-i18n="pp.photos.h">Photographs and the colour-season quiz</a></li>
         <li><a href="#perm" data-i18n="pp.perm.h">Permissions</a></li>
-        <li><a href="#mlkit" data-i18n="pp.mlkit.h">Google ML Kit</a></li>
+        <li><a href="#mlkit" data-i18n="pp.mlkit.h">Background removal: Google ML Kit (Android) and Apple Vision (iOS)</a></li>
         <li><a href="#weather" data-i18n="pp.weather.h">Weather and destinations</a></li>
         <li><a href="#purchases" data-i18n="pp.purchases.h">Purchases</a></li>
-        <li><a href="#crash" data-i18n="pp.crash.h">App diagnostics from Google Play</a></li>
+        <li><a href="#crash" data-i18n="pp.crash.h">App diagnostics from Google Play and Apple</a></li>
         <li><a href="#sharing" data-i18n="pp.sharing.h">Sharing and home-screen widgets</a></li>
-        <li><a href="#backup" data-i18n="pp.backup.h">Android backups and new phones</a></li>
+        <li><a href="#backup" data-i18n="pp.backup.h">Backups and new phones</a></li>
         <li><a href="#retention" data-i18n="pp.retention.h">Retention, security and deletion</a></li>
         <li><a href="#dont" data-i18n="pp.dont.h">What we never do</a></li>
         <li><a href="#rights" data-i18n="pp.rights.h">Your rights</a></li>
@@ -67,7 +67,7 @@
       <li data-i18n-html="pp.glance.l1">No account, no sign-in and no advertising.</li>
       <li data-i18n-html="pp.glance.l2">Your photos, wardrobe, plans and quiz results are kept in private storage on your device. Capsify runs no server and never receives them.</li>
       <li data-i18n-html="pp.glance.l3">Photo editing, background removal and colour analysis happen on your device.</li>
-      <li data-i18n-html="pp.glance.l4">Some information does leave your device, only to provide specific features: technical data to Google for ML Kit, a destination's coordinates to MET Norway for weather, and purchase information with Google Play.</li>
+      <li data-i18n-html="pp.glance.l4">Some information does leave your device for specific features: technical data to Google for ML Kit on Android, destination coordinates and connection data to MET Norway for weather, and purchase information with Google Play or the Apple App Store.</li>
       <li data-i18n-html="pp.glance.l5">Capsify includes no advertising or behavioural-analytics service of its own, and never sells your data.</li>
     </ul>
     </div>
@@ -78,46 +78,46 @@
 
     <h2 id="photos" data-i18n="pp.photos.h">Photographs and the colour-season quiz</h2>
     <ul>
-      <li data-i18n-html="pp.photos.l1">You choose individual photographs through Android's image picker or take them with the system camera. Capsify does not request access to your whole photo library.</li>
-      <li data-i18n-html="pp.photos.l2">Photograph editing, colour detection and colour-season analysis take place on your device. Background removal uses Google ML Kit, which processes images on the device without sending the photographs or the results to Google's servers.</li>
+      <li data-i18n-html="pp.photos.l1">You choose individual photographs through the system image picker or take them with the camera. On iOS, the app may request camera or photo library permission depending on the feature you select.</li>
+      <li data-i18n-html="pp.photos.l2">Photograph editing, colour detection and colour-season analysis take place on your device. Background removal uses Google ML Kit on Android and Apple Vision on iOS. Both process images locally without sending the photographs or results to their servers for this operation.</li>
       <li data-i18n-html="pp.photos.l3">The optional selfie is used only to analyse colours and suggest quiz answers. It does not identify you and no facial-recognition profile is created. If you save your result, the app stores your colour season and the date you saved it — not the selfie and not your full answers.</li>
       <li data-i18n-html="pp.photos.l4">Selfies are not kept as profile photographs. Temporary image files may remain in the app's cache until it is cleared. The original photographs in your gallery are never changed.</li>
     </ul>
 
     <h2 id="perm" data-i18n="pp.perm.h">Permissions</h2>
-    <p data-i18n-html="pp.perm.p">The app asks Android only for internet access and network state (for weather forecasts, the ML Kit model and Google Play) and for Google Play Billing (for purchases). It does not request access to your camera, photo library, location, contacts or microphone: when you take or choose a photo, Android's own camera or picker hands the app only that photo.</p>
+    <p data-i18n-html="pp.perm.p">The app asks Android only for internet access and network state (for weather forecasts, the ML Kit model and Google Play) and for Google Play Billing (for purchases). It does not request access to your camera, photo library, location, contacts or microphone: when you take or choose a photo, Android's own camera or picker hands the app only that photo. On iOS, Capsify may ask permission to use the camera or photo library depending on the feature selected. Neither version requests GPS location, contacts or microphone access.</p>
 
-    <h2 id="mlkit" data-i18n="pp.mlkit.h">Google ML Kit</h2>
-    <p data-i18n-html="pp.mlkit.p1">Google Play services may download and update the model that background removal uses.</p>
+    <h2 id="mlkit" data-i18n="pp.mlkit.h">Background removal: Google ML Kit (Android) and Apple Vision (iOS)</h2>
+    <p data-i18n-html="pp.mlkit.p1">Google Play services may download and update the model that background removal uses. On iOS, background removal uses Apple Vision, which processes images locally without downloading the Google ML Kit model or sending images to a remote service for this operation. The following ML Kit disclosures apply to Android only.</p>
     <p data-i18n-html="pp.mlkit.p2">ML Kit sends technical data to Google for diagnostics and usage analytics. This includes device and app information, device or installation identifiers, performance information and information about how the feature works. It does not send the photographs being analysed.</p>
     <p data-i18n-html="pp.mlkit.p3">See ML Kit's <a href="https://developers.google.com/ml-kit/android-data-disclosure">data disclosure</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 
     <h2 id="weather" data-i18n="pp.weather.h">Weather and destinations</h2>
     <p data-i18n-html="pp.weather.p1">Capsify does not access your device's GPS or current location. Destination searches use a city index included in the app, so what you type stays on your device.</p>
-    <p data-i18n-html="pp.weather.p2">To get a forecast, Capsify sends the selected destination's coordinates, rounded to at most four decimal places, directly to MET Norway over HTTPS. The request also includes the app's name and version and the publisher's contact email.</p>
-    <p data-i18n-html="pp.weather.p3">MET Norway also receives your connection's IP address and logs it together with the coordinates in the request. Your photographs, name and quiz answers are never part of weather requests. See <a href="https://www.met.no/en/About-us/privacy">MET Norway's privacy policy</a>.</p>
+    <p data-i18n-html="pp.weather.p2">To get a forecast, Capsify sends the selected destination's coordinates, rounded to at most four decimal places, directly to MET Norway over HTTPS. The request also includes the app's name and version and the publisher's contact email. These coordinates represent the destination you select, not necessarily your current location.</p>
+    <p data-i18n-html="pp.weather.p3">MET Norway also receives your connection's IP address and logs it together with the coordinates in the request for service operation, security and technical diagnostics. Your photographs, name and quiz answers are never part of weather requests. See <a href="https://www.met.no/en/About-us/privacy">MET Norway's privacy policy</a>.</p>
 
     <h2 id="purchases" data-i18n="pp.purchases.h">Purchases</h2>
-    <p data-i18n-html="pp.purchases.p1">Google Play processes Premium payments and subscriptions. Capsify never receives your card or bank details.</p>
-    <p data-i18n-html="pp.purchases.p2">The app receives limited purchase information — purchased products, purchase tokens, purchase status and purchase times — to grant and restore Premium access. Purchase tokens are used to acknowledge purchases with Google Play and are not stored by Capsify. A limited record of your Premium access status is kept on your device so Premium keeps working offline for a few days.</p>
-    <p data-i18n-html="pp.purchases.p3">Google keeps its purchase records under its own policies. You can manage or cancel subscriptions in Google Play. Uninstalling Capsify does not cancel a subscription.</p>
+    <p data-i18n-html="pp.purchases.p1">Google Play on Android and the Apple App Store on iOS process Premium payments and subscriptions. Capsify never receives your card or bank details.</p>
+    <p data-i18n-html="pp.purchases.p2">On Android, the app receives limited purchase information — purchased products, purchase tokens, purchase status and purchase times — to grant and restore Premium access. Purchase tokens are used to acknowledge purchases with Google Play and are not stored by Capsify. A limited record of your Premium access status is kept on your device so Premium keeps working offline for a few days. On iOS, StoreKit provides limited transaction information, including product identifiers, transaction identifiers, status and purchase times, to activate, verify and restore Premium access. This information is handled on the device; Capsify operates no purchase-validation server.</p>
+    <p data-i18n-html="pp.purchases.p3">Google and Apple keep purchase records under their own policies. You can manage or cancel subscriptions in Google Play or through your Apple Account subscription settings, respectively. Uninstalling Capsify does not cancel a subscription. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
-    <h2 id="crash" data-i18n="pp.crash.h">App diagnostics from Google Play</h2>
-    <p data-i18n-html="pp.crash.p">If you have agreed on your device to share usage and diagnostics with Google, Google Play may give us anonymous crash reports and performance statistics (Android vitals) through the Play Console. They do not identify you.</p>
+    <h2 id="crash" data-i18n="pp.crash.h">App diagnostics from Google Play and Apple</h2>
+    <p data-i18n-html="pp.crash.p">If you have agreed on your device to share usage and diagnostics with Google, Google Play may give us anonymous crash reports and performance statistics (Android vitals) through the Play Console. They do not identify you. On iOS, depending on your device's analytics-sharing settings, Apple may make crash reports and performance statistics available to us through App Store Connect. Capsify integrates no behavioural analytics service of its own.</p>
 
     <h2 id="sharing" data-i18n="pp.sharing.h">Sharing and home-screen widgets</h2>
-    <p data-i18n-html="pp.sharing.p1">When you share an outfit card or a plan, Capsify creates an image and passes it to the app or destination you pick in Android's share sheet. The recipient may keep or process that image under its own privacy policy.</p>
-    <p data-i18n-html="pp.sharing.p2">The most recent exported card stays in the app's local storage; Capsify tries to remove earlier exports. Home-screen widgets show images and information generated on your device from your capsules, outfits and weather forecasts.</p>
+    <p data-i18n-html="pp.sharing.p1">When you share an outfit card or a plan, Capsify creates an image and passes it to the app or destination you pick in the system share sheet. The recipient may keep or process that image under its own privacy policy.</p>
+    <p data-i18n-html="pp.sharing.p2">The most recent exported card stays in the app's local storage; Capsify tries to remove earlier exports. On Android, home-screen widgets show images and information generated on your device from your capsules, outfits and weather forecasts.</p>
 
-    <h2 id="backup" data-i18n="pp.backup.h">Android backups and new phones</h2>
+    <h2 id="backup" data-i18n="pp.backup.h">Backups and new phones</h2>
     <p data-i18n-html="pp.backup.p1">Depending on your device and settings, Android may back up the app's records, settings and generated widget images to your personal backup service. Original wardrobe photographs and your own capsule covers, kept in the app's documents folder, are excluded from the cloud backup. Smaller, reduced-quality copies of those photographs are included in the cloud backup, so they can be restored if you reinstall Capsify.</p>
     <p data-i18n-html="pp.backup.p2">On Android 12 and later, a device-to-device transfer to a new phone may also include wardrobe photographs, your own covers and exported outfit cards.</p>
-    <p data-i18n-html="pp.backup.p3">Android and your backup provider run these backups and transfers. Capsify cannot access your personal Google backup. You can manage backups in your device settings.</p>
+    <p data-i18n-html="pp.backup.p3">Android and your backup provider run these backups and transfers. Capsify cannot access your personal Google backup. You can manage backups in your device settings. On iOS, depending on device settings, app data may be included in system backups, including iCloud. Capsify cannot access your personal iCloud backup. On both platforms, you can also manually export a Capsify backup file and choose where to save it. The protection of that file depends on the storage location and service you choose.</p>
 
     <h2 id="retention" data-i18n="pp.retention.h">Retention, security and deletion</h2>
-    <p data-i18n-html="pp.retention.p1">Information is stored in the app's private Android storage, which other apps cannot read; its protection also depends on your device's operating system and security settings. Weather requests travel over an encrypted (HTTPS) connection.</p>
+    <p data-i18n-html="pp.retention.p1">Information is stored in the app's private storage on Android or iOS, which other apps cannot read; its protection also depends on your device's operating system and security settings. Weather requests travel over an encrypted (HTTPS) connection.</p>
     <p data-i18n-html="pp.retention.p2">You can delete wardrobe items, capsules and looks in the app. Earlier information may remain for a while in local recovery copies, temporary files or exported images.</p>
-    <p data-i18n-html="pp.retention.p3">Clearing the app's storage or uninstalling Capsify removes its local data. It does not delete the original photographs in your gallery, images you have already shared, external backups, or records held by Google Play and other providers. Restoring a backup may bring back previously saved information.</p>
+    <p data-i18n-html="pp.retention.p3">Clearing the app's storage or uninstalling Capsify removes its local data. It does not delete the original photographs in your gallery, images you have already shared, external backups, or records held by Google Play, Apple and other providers. Restoring a backup may bring back previously saved information.</p>
     <p data-i18n-html="pp.retention.p4">Third-party services keep information according to their own policies. Capsify keeps none on its own servers, because it has none.</p>
 
     <h2 id="dont" data-i18n="pp.dont.h">What we never do</h2>
@@ -125,14 +125,14 @@
       <li data-i18n-html="pp.dont.l1">We do not sell, rent or trade your personal data.</li>
       <li data-i18n-html="pp.dont.l2">We do not show ads or use advertising identifiers.</li>
       <li data-i18n-html="pp.dont.l3">We do not track you across apps or websites or build a profile of you.</li>
-      <li data-i18n-html="pp.dont.l4">We do not use facial recognition, your location, your contacts or your microphone.</li>
+      <li data-i18n-html="pp.dont.l4">We do not use facial recognition, access your device's GPS or current location, your contacts or your microphone.</li>
     </ul>
 
     <h2 id="rights" data-i18n="pp.rights.h">Your rights</h2>
-    <p data-i18n-html="pp.rights.p">Depending on where you live — for example under the EU and UK GDPR or California law — you may have the right to access, correct, delete or export your personal data and to object to its use. Because Capsify does not hold your data on a server, you exercise these rights directly in the app, by editing or deleting your information, or by uninstalling it. For data handled by Google or MET Norway, their own policies apply. You can always contact us, and you have the right to complain to your local data-protection authority.</p>
+    <p data-i18n-html="pp.rights.p">Depending on where you live — for example under the EU and UK GDPR or California law — you may have the right to access, correct, delete or export your personal data and to object to its use. Because Capsify does not hold your data on a server, you exercise these rights directly in the app, by editing or deleting your information, or by uninstalling it. For data handled by Google, Apple or MET Norway, their own policies apply. You can always contact us, and you have the right to complain to your local data-protection authority.</p>
 
     <h2 id="choices" data-i18n="pp.choices.h">Your choices</h2>
-    <p data-i18n-html="pp.choices.p">You can skip the optional name, take the colour-season quiz without a selfie, choose which photographs to add, and decide whether to share images or add home-screen widgets. You can edit or delete items, capsules and looks at any time, and cancel a subscription in Google Play › Payments & subscriptions.</p>
+    <p data-i18n-html="pp.choices.p">You can skip the optional name, take the colour-season quiz without a selfie, choose which photographs to add, and decide whether to share images or add home-screen widgets. You can edit or delete items, capsules and looks at any time, and cancel a subscription in Google Play › Payments & subscriptions (Android) or in your Apple Account subscription settings (iOS).</p>
 
     <h2 id="children" data-i18n="pp.children.h">Children</h2>
     <p data-i18n-html="pp.children.p">Capsify is not directed at children under 13, and we do not knowingly collect information from them.</p>
